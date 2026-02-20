@@ -1,7 +1,7 @@
 import google.generativeai as genai
 import os
 
-genai.configure(api_key=os.environ["GEMINI_API_TOKEN"])  # or use environment variable
+genai.configure(api_key=os.environ["AIzaSyAkGjGuilyELqhLpvAPjqCbRzrXxL8LKJo"])  # or use environment variable
 
 # Function to generate a response
 def run(prompt):
